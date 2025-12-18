@@ -1,0 +1,174 @@
+/* Styles généraux */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* En-tête */
+header {
+    background-color: #0d6efd;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 40px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #ffc107;
+}
+
+/* Section Présentation */
+#presentation {
+    padding: 40px;
+    background-color: #f8f9fa;
+    text-align: center;
+    height: 90vh;
+}
+
+#presentation h2 {
+    margin-bottom: 20px;
+}
+#presentation p {
+    max-width: 600px;
+    margin: 0 auto;
+}
+.section {
+    padding: 20px;
+    width: 80% ;
+    display: flex;
+} 
+.section .left{
+    width: 48%;
+    margin-right: 30px;
+}
+
+.section .right {
+    width: 60%;
+}
+.section .left {
+    float: left;
+}
+.section .right {
+    float: right;
+}
+.section .left img{
+    width: 100%;
+    height: auto;
+}
+
+.section .right h2{
+    color: #0d6efd;
+    font-weight: bold;
+    text-align: left;
+}
+
+.section .right p{
+    text-align: justify;
+}
+
+/* Section Programme */
+#programme {
+    padding: 40px;
+    background-color: #e9ecef;
+    text-align: center;
+}
+#programme h2 {
+    margin-bottom: 20px;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.card img {
+    width: 250px;
+    object-fit: cover;
+    height: 200px;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #0d6efd;
+}
+.card p {
+    font-size: 15px;
+}   
+
+/* Section Contact */
+#contact {
+    padding: 40px;
+}
+
+#contact h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#contact p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer{
+    background-color: #222;
+    color: white;
+    padding: 20px ;
+    text-align: center;
+
+}
+
+
+
